@@ -1,7 +1,7 @@
 window.FERNANDA = {
   to: "Fernanda",
   from: "Seu amor",
-  since: "2023-01-01T00:00:00",
+  since: "2025-09-23T00:00:00",
   heroEyebrow: "Para a minha pessoa favorita",
   heroLine: "Fiz esse cantinho para lembrar, todos os dias, o quanto você é especial para mim.",
   letter: `Fernanda,
