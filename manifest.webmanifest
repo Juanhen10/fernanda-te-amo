@@ -1,0 +1,19 @@
+{
+  "name": "Fernanda, te amo",
+  "short_name": "Fernanda",
+  "description": "Uma carta viva para a Fernanda.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf4ec",
+  "theme_color": "#5a1a2b",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
